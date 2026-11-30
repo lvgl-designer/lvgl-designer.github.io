@@ -1,0 +1,35 @@
+# anyui
+
+> anyui builds LVGL user interfaces. anyui-LIVE is the current browser-based and desktop LVGL UI designer with native rendering, live preview, code generation, a local simulator, and a built-in AI agent. anyui is the classic desktop LVGL designer.
+
+Primary product URLs:
+- anyui-LIVE: https://anyui.tech/
+- anyui (classic): https://anyui.tech/docs/anyui/
+
+## anyui-LIVE
+
+- [Overview](https://anyui.tech/): What anyui-LIVE does, its core features, and how the browser and desktop versions work together.
+- [Get Started](https://anyui.tech/docs/anyui-LIVE/guide/get-started.html): Create a project, design a first LVGL screen, preview it, and export generated code.
+- [Introduction](https://anyui.tech/docs/anyui-LIVE/guide/introduction.html): Differences between anyui-LIVE and anyui, and which workflow fits which use case.
+- [Workspace](https://anyui.tech/docs/anyui-LIVE/guide/workspace.html): Create, select, open, and manage LVGL projects.
+- [Editor Overview](https://anyui.tech/docs/anyui-LIVE/guide/editor/Overview.html): Canvas, toolbar, navigator, inspector, status bar, preview, and code viewer.
+- [Canvas](https://anyui.tech/docs/anyui-LIVE/guide/editor/canvas.html): Place, select, arrange, and align LVGL widgets.
+- [Inspector](https://anyui.tech/docs/anyui-LIVE/guide/editor/Inspector.html): Edit widget properties, styles, states, and events.
+- [Preview](https://anyui.tech/docs/anyui-LIVE/guide/editor/preview.html): Validate layout and interaction behavior before exporting.
+- [Code Generation](https://anyui.tech/docs/anyui-LIVE/guide/Subject/codegen.html): Convert the canvas design into portable LVGL C source code.
+- [LVGL Version Switching](https://anyui.tech/docs/anyui-LIVE/guide/Subject/dynamic-lvgl-version.html): Switch between LVGL 8.3.7 and 9.2.2 through 9.6.0 at runtime.
+- [Desktop App](https://anyui.tech/docs/anyui-LIVE/guide/desktop.html): Export generated sources to local project folders and build the simulator.
+- [Agent](https://anyui.tech/docs/anyui-LIVE/guide/agent.html): Built-in AI agent that plans, reviews, and edits LVGL interfaces in the editor.
+- [FAQ](https://anyui.tech/docs/anyui-LIVE/guide/faq.html): Answers to common anyui-LIVE questions, including offline agent conversations.
+
+## anyui (classic)
+
+- [anyui Overview](https://anyui.tech/docs/anyui/): Professional LVGL UI designer, code generator, and simulator.
+- [Getting Started](https://anyui.tech/docs/anyui/get-started.html): Installation and first-project instructions.
+- [Documentation](https://anyui.tech/docs/anyui/guide/): Widget design, resources, animation, HOC components, and advanced topics.
+- [Latest Release](https://anyui.tech/docs/anyui/release/release-latest.html): Current release notes and downloads.
+
+## Chinese documentation
+
+- [anyui-LIVE 中文文档](https://anyui.tech/zh/): anyui-LIVE 的中文概览、指南与常见问题。
+- [anyui 中文文档](https://anyui.tech/zh/docs/anyui/): anyui 的中文使用指南与版本说明。
